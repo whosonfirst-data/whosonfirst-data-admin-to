@@ -186,7 +186,7 @@
         "iso:code":"TO-01",
         "iso:id":"TO-01",
         "unlc:id":"TO-01",
-        "wd:id":"Q18472979"
+        "wd:id":"Q4533167"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"TO",
@@ -207,7 +207,7 @@
         "ton",
         "eng"
     ],
-    "wof:lastmodified":1695884803,
+    "wof:lastmodified":1796136281,
     "wof:name":"Eua",
     "wof:parent_id":85632455,
     "wof:placetype":"region",
